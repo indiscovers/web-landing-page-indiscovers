@@ -11,7 +11,7 @@ a:focus-visible{outline:2px solid var(--lime);outline-offset:5px}
 nav{margin-left:auto;display:flex;gap:32px;font-size:14px;font-weight:600;color:var(--muted)}
 nav a:hover,.text-link:hover,.footer a:hover{color:var(--lime)}
 .nav-cta{border:1px solid #a8b4ba;border-radius:7px;padding:10px 16px;font-size:14px;font-weight:700}
-.nav-cta span{color:var(--lime);margin-left:8px}
+.nav-cta span[aria-hidden]{color:var(--lime);margin-left:8px}
 .hero{display:grid;grid-template-columns:1fr 1.08fr;gap:48px;align-items:center;padding-top:56px;padding-bottom:64px}
 .hero-copy{padding-block:24px}
 .eyebrow,.index,.art-top,.art-bottom{font-family:"Consolas","Courier New",monospace;font-size:12px;font-weight:700;letter-spacing:1.4px}
@@ -70,3 +70,11 @@ h1 em{color:#426b83}
 .eyebrow{color:#33556e}
 .art{box-shadow:0 18px 45px #203b4d20}
 .social-card:hover{border-color:#33556e}
+
+.language-switch{display:inline-flex;align-items:center;gap:2px;padding:3px;border:1px solid #a8b4ba;border-radius:8px;flex:none}
+.language-switch button{font:inherit;font-size:13px;font-weight:700;color:var(--muted);background:transparent;border:0;border-radius:5px;padding:7px 9px;cursor:pointer}
+.language-switch button[aria-pressed="true"]{background:#33556e;color:#f8f5eb}
+.language-switch button:focus-visible{outline:2px solid #33556e;outline-offset:2px}
+@media(max-width:850px){.header{gap:16px}}
+@media(max-width:640px){.language-switch{margin-left:auto}.nav-cta{margin-left:0;padding:8px 10px}.header{gap:8px}.language-switch button{padding:6px 7px}}
+@media(max-width:360px){.header .brand{font-size:18px;gap:5px}.header .brand img{width:26px;height:26px}}
